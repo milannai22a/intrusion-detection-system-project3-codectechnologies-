@@ -233,4 +233,5 @@ All 3 models achieved **100% accuracy** on the test set (1,000 records):
 
 ## Author
 **Cybersecurity Internship — Project 3**  
-Codec Technologies | vaishali@codectechnologies.in
+Codec Technogies 
+made by milan nai 
